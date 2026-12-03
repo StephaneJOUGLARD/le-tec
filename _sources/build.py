@@ -375,7 +375,7 @@ b += '<section class="section"><div class="wrap prose"><ul>' + "".join(f'<li><a 
 pages.append(page("plan-du-site.html", "Plan du site — TEC", "Plan du site le-tec.fr.", b, crumbs=[("Accueil",""),("Plan du site","plan-du-site.html")]))
 
 # ======================= FICHIERS TECHNIQUES =======================
-today = "2026-11-07"
+today = "2026-12-03"
 def lastmod(pth):
     m = re.search(r"/(.+)\.html", "/"+pth)
     for x in BLOG + ACTU:

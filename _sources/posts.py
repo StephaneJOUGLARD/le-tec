@@ -130,6 +130,57 @@ BLOG = [
 ]
 
 ACTU = [
+ dict(slug="projet-loi-relance-logement-assemblee-novembre-2026", date="2026-12-03", cat="jur", catl="Juridique",
+  title="Projet de loi « Relance logement » : ce que contient le texte voté par l'Assemblée nationale, et pourquoi rien n'est encore acquis",
+  short="Loi « Relance logement » : le texte des députés, avant la suite de la navette",
+  desc="Opérations d'intérêt local, mission complète de maîtrise d'œuvre, DPE et location, seuils adaptés à l'altitude : le texte du 24 novembre 2026 et ses suites après l'échec de la CMP.",
+  body="""<p>Déposé au Sénat le 25 juin 2026 et adopté par les sénateurs le 8 juillet, le <strong>projet de loi visant la relance et la décentralisation du logement</strong> a été voté en première lecture par l'Assemblée nationale le <strong>24 novembre 2026</strong> (texte adopté n° 372), sous procédure accélérée. Réunie le 2 décembre, la commission mixte paritaire n'a pas trouvé d'accord : le texte repart pour une nouvelle lecture dans les deux assemblées. Les mesures décrites ci-dessous sont donc celles de la version des députés ; elles peuvent encore être modifiées ou supprimées.</p>
+<h2>Les opérations d'intérêt local : déroger au PLU pour produire des logements</h2>
+<p>L'article 2 crée un article L. 318-10 du code de l'urbanisme. Lorsque l'offre de logements est manifestement insuffisante (évolution démographique, part des résidences secondaires, besoins des travailleurs saisonniers, implantation d'activités…), le préfet peut instaurer, à la demande de la commune ou de l'intercommunalité, une <strong>opération d'intérêt local</strong>. Dans son périmètre, limité aux zones urbaines ou à urbaniser, les permis peuvent déroger au règlement du PLU pour des projets qui augmentent le nombre de logements, sous réserve d'une bonne insertion dans le tissu existant. Les logements créés sont réservés à la résidence principale, avec une ouverture au logement des saisonniers.</p>
+<p>Le texte des députés assortit ces dérogations de plusieurs conditions qui intéressent directement la conduite des opérations :</p>
+<ul>
+<li><strong>Mission complète de maîtrise d'œuvre :</strong> lorsque le recours à un architecte est obligatoire, le maître d'ouvrage doit lui confier une mission comprenant au moins la conception, la direction de l'exécution des travaux et l'assistance aux opérations de réception.</li>
+<li><strong>Accessibilité :</strong> un projet d'habitat collectif créant au moins cinq logements doit comporter au moins 20 % de logements accessibles dès l'achèvement des travaux.</li>
+<li><strong>Architecte des Bâtiments de France :</strong> son accord devient un avis simple aux abords des monuments historiques ; lorsqu'il recommande des modifications, il doit en indiquer l'incidence financière et, si elles pèsent sur la performance énergétique, leurs effets sur le DPE et le coût global de l'opération.</li>
+<li><strong>Transformation de bâtiments existants :</strong> le préfet pourra accorder des dérogations à certaines règles de construction pour transformer en logements des bâtiments dont la structure ou les matériaux ne permettent pas d'atteindre les exigences du neuf.</li>
+</ul>
+<h2>DPE et location : le calendrier des interdictions remis en cause</h2>
+<p>Lors de l'examen en séance, un amendement adopté le 17 novembre par 108 voix contre 102 a réécrit le critère de décence énergétique de l'article 6 de la loi du 6 juillet 1989 : le texte voté remplace la référence aux classes du DPE par un seuil maximal de consommation d'énergie finale et supprime le calendrier progressif d'interdiction de louer les logements classés G, F puis E issu de la loi Climat et résilience. Un autre article prévoit que les seuils des classes du DPE soient <strong>adaptés progressivement selon l'altitude</strong> du bâtiment, ce qui concerne directement les communes de montagne. Ces dispositions sont parmi les plus discutées du texte et leur sort dépendra de la suite de la navette.</p>
+<h2>Reconstruire après un sinistre de grande ampleur</h2>
+<p>Le texte crée aussi un régime permanent (article L. 111-15-1 du code de l'urbanisme) : après un sinistre de grande ampleur constaté par décret, la reconstruction ou la réfection, à l'identique ou avec des adaptations, serait autorisée nonobstant les règles d'urbanisme contraires pendant une durée de cinq ans au plus, dans le respect des règles relatives aux risques naturels, technologiques ou miniers.</p>
+<div class="callout"><h4>Ce que cela change pour vos opérations</h4><ul>
+<li>Pour l'instant, rien : le droit en vigueur s'applique, y compris le calendrier d'interdiction de location des logements les plus énergivores. Les programmes de rénovation de logements locatifs ne doivent pas être différés sur la foi d'un texte non définitif.</li>
+<li>Dans les communes touristiques et de montagne, les opérations d'intérêt local pourraient ouvrir de nouvelles possibilités pour des programmes de logements permanents ou saisonniers : à intégrer dès les études de faisabilité si la loi est adoptée en l'état.</li>
+<li>L'exigence d'une mission complète, direction de l'exécution et assistance à la réception comprises, confirme le rôle du maître d'œuvre d'exécution jusqu'à la livraison sur ces opérations dérogatoires.</li>
+</ul></div>""",
+  sources=[("Sénat — Dossier législatif « Relance et décentralisation du logement » (mis à jour le 1er décembre 2026)", "https://www.senat.fr/dossier-legislatif/pjl25-801.html"),
+           ("Assemblée nationale — Projet de loi modifié en première lecture, texte adopté n° 372 du 24 novembre 2026", "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0372_texte-adopte-seance"),
+           ("Banque des Territoires (Localtis) — Loi Relance logement : adopté à l'Assemblée, le texte attend son arbitrage final le 2 décembre (25 novembre 2026)", "https://www.banquedesterritoires.fr/loi-relance-logement-adopte-lassemblee-le-texte-attend-son-arbitrage-final-le-2-decembre"),
+           ("Batiweb — DPE : la fin des interdictions de location ? (novembre 2026)", "https://www.batiweb.com/actualites/legislation/passoires-thermiques-deputes-amendement-interdiction-location-49635"),
+           ("Lyon Pôle Immo — Loi relance logement : l'échec de la commission mixte paritaire (2 décembre 2026)", "http://www.lyonpoleimmo.com/2026/12/02/96385/loi-relance-logement-lechec-de-la-commission-mixte-paritaire/")]),
+ dict(slug="securite-incendie-solutions-effet-equivalent-arretes-novembre-2026", date="2026-12-03", cat="tech", catl="Technique",
+  title="Sécurité incendie : les arrêtés du 5 novembre 2026 rendent opérationnelles les solutions d'effet équivalent",
+  short="Sécurité incendie : le cadre des solutions d'effet équivalent est complet",
+  desc="Désenfumage et résistance au feu : deux arrêtés publiés au JO du 15 novembre 2026 fixent la méthode des études d'ingénierie et le rôle des organismes tiers de validation.",
+  body="""<p>Depuis la loi ESSOC et l'ordonnance de 2020 réécrivant le livre Ier du code de la construction et de l'habitation, un maître d'ouvrage peut s'écarter d'une règle de moyens à condition de démontrer, par une <strong>solution d'effet équivalent</strong> (SEE), qu'il atteint les mêmes résultats. Pour la sécurité incendie, le décret n° 2025-1100 du 19 novembre 2025 avait posé le principe d'une ou plusieurs études d'ingénierie de sécurité incendie (article R. 141-3 du CCH). Il manquait la méthode : deux arrêtés du 5 novembre 2026, publiés au Journal officiel du <strong>15 novembre 2026</strong> et entrés en vigueur le lendemain, la fournissent.</p>
+<h2>Deux domaines ouverts : désenfumage et résistance au feu</h2>
+<p>Le premier arrêté s'applique aux établissements recevant du public, aux immeubles de grande hauteur, aux bâtiments d'habitation et aux bâtiments à usage professionnel. Il limite le recours aux SEE au <strong>désenfumage</strong> et à la <strong>résistance au feu</strong>, et organise l'étude autour de quelques notions clés :</p>
+<ul>
+<li>une <strong>solution de référence</strong>, c'est-à-dire un bâtiment conforme à la réglementation et aussi proche que possible du projet, à laquelle la SEE doit être au moins équivalente ;</li>
+<li>des <strong>scénarios d'incendie de dimensionnement</strong> (« feux types » décrits en annexe ou « feux libres » justifiés par le bureau d'ingénierie) ;</li>
+<li>des <strong>critères de performance</strong> quantitatifs, notamment le temps de mise en sécurité des occupants.</li>
+</ul>
+<p>Un système d'extinction automatique peut être pris en compte, mais seulement pour contrôler le feu, jamais pour l'éteindre complètement, et les scénarios les plus pénalisants doivent aussi être étudiés sans lui. Pour un ERP ou un IGH, les scénarios retenus sont soumis à l'avis préalable de la commission de sécurité. Lorsque ces scénarios restreignent l'usage du bâtiment, les limitations sont traduites en consignes d'exploitation remises au maître d'ouvrage.</p>
+<h2>Une validation par un organisme tiers indépendant</h2>
+<p>Le second arrêté fixe les exigences applicables aux organismes tiers chargés de valider les SEE, en cohérence avec le cadre européen de l'accréditation. Le bureau d'ingénierie qui a réalisé l'étude ne peut pas être l'organisme validateur sur le même projet.</p>
+<div class="callout"><h4>Ce que cela change pour vos opérations</h4><ul>
+<li>En réhabilitation, transformation de bureaux en logements ou bâtiments industriels complexes, une SEE peut débloquer une contrainte de désenfumage ou de stabilité au feu : la décision doit être prise en phase conception, car l'étude, la validation et, pour un ERP, l'avis de la commission de sécurité allongent le calendrier.</li>
+<li>Prévoir au budget l'étude d'ingénierie et la validation par l'organisme tiers, et vérifier que les consignes d'exploitation éventuelles sont compatibles avec l'usage prévu par le maître d'ouvrage.</li>
+<li>En phase chantier, la mise en œuvre doit être strictement conforme aux hypothèses de l'étude : toute variante d'entreprise touchant au désenfumage ou à la protection au feu doit être revue à l'aune de la SEE avant d'être acceptée.</li>
+</ul></div>""",
+  sources=[("Arrêté du 5 novembre 2026 précisant les modalités de réalisation des études d'ingénierie de sécurité incendie relatives aux solutions d'effet équivalent — Légifrance", "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055088418"),
+           ("Arrêté du 5 novembre 2026 relatif aux organismes tiers chargés de la validation des solutions d'effet équivalent dans le domaine de la sécurité contre les risques d'incendie — Légifrance", "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055088461"),
+           ("Le Moniteur — Vos textes officiels du lundi 16 novembre 2026", "https://www.lemoniteur.fr/reglementation/textes-officiels/re-2020-securite-incendie-cee-anru-vos-textes-officiels-du-lundi-16-novembre-2026.7NNQ7HCZSJATZAH6SY7R6CI2DA.html")]),
  dict(slug="facturation-electronique-btp-septembre-2026", date="2026-08-25", cat="jur", catl="Juridique",
   title="Facturation électronique : depuis le 1er septembre 2026, toutes les entreprises du BTP doivent pouvoir recevoir des factures électroniques",
   short="Facturation électronique : réception obligatoire au 1er septembre 2026",
